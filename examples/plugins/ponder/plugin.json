@@ -1,0 +1,9 @@
+{
+  "id": "ponder",
+  "name": "Ponder Prompt",
+  "version": "1.0.0",
+  "author": "Community example",
+  "description": "A tiny daily reflection prompt card — a working example of the Vellum community plugin format.",
+  "tag": "Community",
+  "slot": "today"
+}
